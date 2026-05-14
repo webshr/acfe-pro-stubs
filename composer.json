@@ -1,0 +1,37 @@
+{
+    "name": "webshr/acfe-pro-stubs",
+    "description": "ACF Extended Pro stubs for static analysis (PHPStan) and IDE autocompletion.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "acf",
+        "acf extended",
+        "wordpress",
+        "static analysis",
+        "phpstan",
+        "stubs"
+    ],
+    "homepage": "https://github.com/webshr/acfe-pro-stubs",
+    "authors": [
+        {
+            "name": "Henrik Liebel",
+            "email": "hello@webshore.eu",
+            "homepage": "https://webshore.eu"
+        }
+    ],
+    "require": {
+        "php": "^8.0",
+        "php-stubs/wordpress-stubs": "^4.7 || ^5.0 || ^6.0"
+    },
+    "require-dev": {
+        "php-stubs/generator": "^0.8",
+        "phpdocumentor/reflection-docblock": "^5.3"
+    },
+    "suggest": {
+        "szepeviktor/phpstan-wordpress": "WordPress extensions for PHPStan"
+    },
+    "scripts": {
+        "generate": "generate-stubs --force --finder=stubs-finder.php --header=\"<?php\" --out=acfe-pro-stubs.php"
+    },
+    "minimum-stability": "stable"
+}
